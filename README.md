@@ -19,3 +19,12 @@ Physical AI 页的「答题方法与表达」「技术基础」「架构与任�
 
 更新网站时需同时发布 `physical-ai/index.html`、`physical-ai/section-audio.js`
 和新增的 `physical-ai/audio/reading-neural-pack-*.bin` 音频文件。
+
+## 主页面解锁
+
+主页面先加载轻量登录界面，按钮就绪后才允许提交。
+手册使用原访问密码，在浏览器内读取、校验并解密压缩材料。
+网络加载失败与密码错误分别提示；不会通过表单将密码发送到服务器。
+
+部署主页面时同时更新 `index.html`、`main-unlock.js`、
+`data/handbook-*.bin` 和 `vendor/fflate.min.js` / `vendor/fflate.LICENSE`。
